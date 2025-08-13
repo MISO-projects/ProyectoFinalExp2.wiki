@@ -1,0 +1,30 @@
+# Grupo10 - MISW4501 Proyecto final 1.
+
+## **Integrantes.**
+| Nombre | Correo |
+| --- | --- |
+| Andrea Villamizar | af.villamizarr1@uniandes.edu.co |
+| Zamir Narro| j.narro@uniandes.edu.co |
+| Alejandro Peña | ja.penat1@uniandes.edu.co |
+| Romel Palomino | r.palominoj@uniandes.edu.co |
+
+**Tutor asignado:** Carlos Andres Acosta Castro - ca.acosta@uniandes.edu.co
+
+
+</pre>
+
+## Entregas MISW4501:
+### Semana 01:
+* Épicas y Features asociados al proyecto:
+   * [User story map](https://miro.com/app/board/uXjVJWrd490=/?share_link_id=411809201326)
+   * [Listado de épicas y features](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_penat1_uniandes_edu_co/Eb2wn_mDCuRGk02A6L7V35IBg7OFfUx1npmKeMFTwwWYdQ?e=wdbGuM)
+* [Acta de constitución del proyecto](https://uniandes-my.sharepoint.com/personal/ja_penat1_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fja%5Fpenat1%5Funiandes%5Fedu%5Fco%2FDocuments%2F2025%20Ciclo%203%2FProyecto%20Final%20I%2FEntrega%201%2FActa%2Dde%2DConstitucion%20final%2Epdf&parent=%2Fpersonal%2Fja%5Fpenat1%5Funiandes%5Fedu%5Fco%2FDocuments%2F2025%20Ciclo%203%2FProyecto%20Final%20I%2FEntrega%201&ga=1)
+* [Tablero del proyecto](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1/backlog)
+* [Video de evidencias](https://voicethread.com/myvoice/thread/31296494)
+### Semana 02:
+* Documento de alcance
+* Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en DevOps 
+* Documento de estrategia de pruebas  
+* Visión de arquitectura
+* Tablero del proyecto
+* Video con evidencias
