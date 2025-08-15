@@ -22,7 +22,7 @@
 * [Tablero del proyecto](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1/backlog)
 * [Video de evidencias](https://voicethread.com/myvoice/thread/31296494)
 ### Semana 02:
-* Documento de alcance
+* [Documento de alcance](Documento-de-alcance)
 * Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en DevOps 
 * Documento de estrategia de pruebas  
 * Visión de arquitectura
