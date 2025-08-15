@@ -1,17 +1,17 @@
 # EDT (Estructura de División del Trabajo) en formato árbol
 # EDT (Estructura de División del Trabajo) en formato tabular 
 
- 1. Gestión del Proyecto — Proyecto Final 1 (PF1)
+ 1. Gestión del Proyecto — Proyecto Final 1 
 
    1.1 Inicio y Organización
 
      1.1.1 Conformación del equipo
 
-     1.1.2 Familiarización con el problema a trabajar durante 16 semanas (PF1 + PF2)
+     1.1.2 Familiarización con el problema a trabajar durante 16 semanas 
 
      1.1.3 Creación Backlog inicial con historias de usuario de alto nivel
 
-     1.1.4 Definición herramientas a usar (p. ej., Jira) y dar acceso al tutor
+     1.1.4 Definición herramientas a usar 
 
    1.2 Análisis y Arquitectura Inicial
 
