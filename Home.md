@@ -23,7 +23,7 @@
 * [Video de evidencias](https://voicethread.com/myvoice/thread/31296494)
 ### Semana 02:
 * [Documento de alcance](Documento-de-alcance)
-* Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en DevOps 
+* [Hoja de trabajo](Hoja-de-trabajo)
 * Documento de estrategia de pruebas  
 * Visión de arquitectura
    * [Diagrama de Contexto](https://github.com/MISO-projects/ProyectoFinal/blob/main/docs/context_diagram.md)
