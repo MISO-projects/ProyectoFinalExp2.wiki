@@ -1,4 +1,7 @@
 # EDT (Estructura de División del Trabajo) en formato árbol
+
+https://drive.google.com/file/d/1O6yq-gEGw5KzHdULRhjxswrOOlzg2_LU/view?usp=sharing
+
 # EDT (Estructura de División del Trabajo) en formato tabular 
 
  1. Gestión del Proyecto — Proyecto Final 1 
