@@ -26,5 +26,7 @@
 * Hoja de trabajo con objetivos, restricciones y requisitos de calidad. Épicas e historias de usuario en DevOps 
 * Documento de estrategia de pruebas  
 * Visión de arquitectura
+   * [Diagrama de Contexto](https://github.com/MISO-projects/ProyectoFinal/blob/main/docs/context_diagram.md)
+   * [Diagrama de Dominio](https://github.com/MISO-projects/ProyectoFinal/blob/main/docs/domain_diagram.md)
 * Tablero del proyecto
 * Video con evidencias
