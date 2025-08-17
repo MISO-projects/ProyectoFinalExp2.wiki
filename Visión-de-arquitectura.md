@@ -37,7 +37,7 @@ El problema central de MediSupply es la falta de una plataforma tecnológica int
 ### Restricciones de tecnología.
 | Restricción | Detalle |
 | --- | --- |
-| Stack de tecnología | - Se utilizará Google Cloud Platform (GCP) para el despliegue y la operación de toda la infraestructura.<br>- El lenguaje de programación seleccionado para la implementación de todos los microservicios será python<br>- Se empleará posttreSQL como el sistema de gestión de bases de datos para la persistencia de datos de los servicios.<br>- Todos los servicios del backend se implementarán como contenedores Docker, orquestados a través de Google Kubernetes Engine (GKE) para garantizar la escalabilidad y alta disponibilidad requeridas.<br>- El proceso de integración y despliegue continuo (CI/CD) se automatizará utilizando Cloud Build para la construcción de los contenedores.<br>- Se desarrollará como una Single-Page Application (SPA) utilizando el framework Angular<br>- Se desarrollará utilizando el framework multiplataforma Kotlin para dar soporte a dispositivos Android y iOS de manera eficiente.|
+| Stack de tecnología | - Se utilizará Google Cloud Platform (GCP) para el despliegue y la operación de toda la infraestructura.<br>- El lenguaje de programación seleccionado para la implementación de todos los microservicios será python<br>- Se empleará postgreSQL como el sistema de gestión de bases de datos para la persistencia de datos de los servicios.<br>- Todos los servicios del backend se implementarán como contenedores Docker, orquestados a través de Google Kubernetes Engine (GKE) para garantizar la escalabilidad y alta disponibilidad requeridas.<br>- El proceso de integración y despliegue continuo (CI/CD) se automatizará utilizando Cloud Build para la construcción de los contenedores.<br>- Se desarrollará como una Single-Page Application (SPA) utilizando el framework Angular<br>- Se desarrollará utilizando el framework multiplataforma Kotlin para dar soporte a dispositivos Android de manera eficiente.|
 | Atributos de Calidad | La solución debe diseñarse para cumplir con altos estándares de disponibilidad (99.95%), escalabilidad (soportar picos de 400 transacciones/minuto) y mantenibilidad |
 | Calidad de software |Se establece como un estándar que cada servicio debe contar con su correspondiente conjunto de pruebas automatizadas (unitarias y de integración) para asegurar su correcto funcionamiento y facilitar su mantenimiento.|
 
@@ -61,7 +61,8 @@ El problema central de MediSupply es la falta de una plataforma tecnológica int
 
 
 ## Modelo de componentes
-<img width="1326" height="715" alt="image" src="https://github.com/user-attachments/assets/bba7331f-3a6e-447e-ad17-09e27998be57" />
+<img width="2054" height="953" alt="image" src="https://github.com/user-attachments/assets/bfc238d1-bf92-4dc7-87b7-4ec6ed9cfda5" />
+
 
 ## Modelo de despliegue
 <img width="1171" height="1016" alt="image" src="https://github.com/user-attachments/assets/4948bc5c-4f5d-4b6f-913c-febf4cf613e9" />
