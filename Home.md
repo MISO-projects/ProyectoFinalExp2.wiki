@@ -25,7 +25,7 @@
 * [Documento de alcance](Documento-de-alcance)
 * [Hoja de trabajo](Hoja-de-trabajo)
 * Documento de estrategia de pruebas  
-* Visión de arquitectura
+* [Visión de arquitectura](https://github.com/MISO-projects/ProyectoFinal/wiki/Visión-de-arquitectura)
    * [Diagrama de Contexto](https://github.com/MISO-projects/ProyectoFinal/blob/main/docs/context_diagram.md)
    * [Diagrama de Dominio](https://github.com/MISO-projects/ProyectoFinal/blob/main/docs/domain_diagram.md)
    * [Diagrama de Componentes](https://uniandes-my.sharepoint.com/:i:/g/personal/af_villamizarr1_uniandes_edu_co/EQrlw2ckuHlBjF0dKAlpTkEBjYnkmbke323JiGwGzRnKkw?e=0qaI1v)
