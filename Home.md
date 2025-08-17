@@ -24,7 +24,7 @@
 ### Semana 02:
 * [Documento de alcance](Documento-de-alcance)
 * [Hoja de trabajo](Hoja-de-trabajo)
-* Documento de estrategia de pruebas  
+* [Documento de estrategia de pruebas](https://docs.google.com/document/d/1txiLBn1pCGib_w3qzMODzfj3gAXhxQF4q7qrDluAQi8/edit?usp=sharing)
 * [Visión de arquitectura](https://github.com/MISO-projects/ProyectoFinal/wiki/Visión-de-arquitectura)
    * [Diagrama de Contexto](https://github.com/MISO-projects/ProyectoFinal/blob/main/docs/context_diagram.md)
    * [Diagrama de Dominio](https://github.com/MISO-projects/ProyectoFinal/blob/main/docs/domain_diagram.md)
