@@ -26,20 +26,17 @@ El problema central de MediSupply es la falta de una plataforma tecnológica int
 |Riesgo de Seguridad| El manejo de información sensible de productos y clientes expone al proyecto a posibles vulnerabilidades si no se implementan controles de seguridad robustos desde el inicio.|
 
 ## Restricciones:
-### Restricciones de negocio.
-| Restricción | Detalle |
-| --- | --- |
-| Tiempo | El proyecto tiene una duración total e inamovible de 16 semanas.<br>Este plazo está dividido en dos fases consecutivas: 8 semanas para el diseño de la arquitectura y 8 semanas para la construcción del prototipo funcional.|
-| Alcance | Este prototipo debe incluir, como mínimo las funcionalidades base definidas en el enunciado del proyecto para las plataformas web y móvil.
-| Recursos | El equipo está fijo a 4 arquitectos para la primera fase(primeras 8 semanas) y 4 desarrolladores para la segunda. |
-|Cumplimiento normativo|El diseño y la implementación de la plataforma deben contemplar y cumplir con las estrictas normativas sanitarias internacionales y locales (ej. FDA, EMA, INVIMA) que rigen los productos de MediSupply.<br>La solución debe asegurar la privacidad y seguridad de los datos sensibles, tanto de los clientes institucionales como de los productos y operaciones comerciales.|
+### [Restricciones de negocio.](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1/backlog?epics=visible&issueParent=10176&selectedIssue=MEDSUP-101)
+### [Restricciones de tecnología.](https://github.com/MISO-projects/ProyectoFinal/wiki/Hoja-de-trabajo#restricciones-de-tecnolog%C3%ADa)
 
-### Restricciones de tecnología.
-| Restricción | Detalle |
-| --- | --- |
-| Stack de tecnología | - Se utilizará Google Cloud Platform (GCP) para el despliegue y la operación de toda la infraestructura.<br>- El lenguaje de programación seleccionado para la implementación de todos los microservicios será python<br>- Se empleará postgreSQL como el sistema de gestión de bases de datos para la persistencia de datos de los servicios.<br>- Todos los servicios del backend se implementarán como contenedores Docker, orquestados a través de Google Kubernetes Engine (GKE) para garantizar la escalabilidad y alta disponibilidad requeridas.<br>- El proceso de integración y despliegue continuo (CI/CD) se automatizará utilizando Cloud Build para la construcción de los contenedores.<br>- Se desarrollará como una Single-Page Application (SPA) utilizando el framework Angular<br>- Se desarrollará utilizando el framework multiplataforma Kotlin para dar soporte a dispositivos Android de manera eficiente.|
-| Atributos de Calidad | La solución debe diseñarse para cumplir con altos estándares de disponibilidad (99.95%), escalabilidad (soportar picos de 400 transacciones/minuto) y mantenibilidad |
-| Calidad de software |Se establece como un estándar que cada servicio debe contar con su correspondiente conjunto de pruebas automatizadas (unitarias y de integración) para asegurar su correcto funcionamiento y facilitar su mantenimiento.|
+## Decisiones de tecnología.
+- Se utilizará Google Cloud Platform (GCP) para el despliegue y la operación de toda la infraestructura.
+- El lenguaje de programación seleccionado para la implementación de todos los microservicios será python
+- Se empleará postgreSQL como el sistema de gestión de bases de datos para la persistencia de datos de los servicios.
+- Todos los servicios del backend se implementarán como contenedores Docker, orquestados a través de Google Kubernetes Engine (GKE) para garantizar la escalabilidad y alta disponibilidad requeridas.
+- El proceso de integración y despliegue continuo (CI/CD) se automatizará utilizando Cloud Build para la construcción de los contenedores.
+- Se desarrollará como una Single-Page Application (SPA) utilizando el framework Angular
+- Se desarrollará utilizando el framework multiplataforma Kotlin para dar soporte a dispositivos Android de manera eficiente.
 
 ## Esfuerzo estimado para construir la aplicación 
 ### Fase I - Diseño de arquitectura:
