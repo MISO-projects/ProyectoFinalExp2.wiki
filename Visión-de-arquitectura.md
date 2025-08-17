@@ -59,10 +59,18 @@ El problema central de MediSupply es la falta de una plataforma tecnológica int
 
 
 
-
-## Modelo de componentes
+## Diagrama de componentes
+[Diagrama](https://uniandes-my.sharepoint.com/:i:/g/personal/af_villamizarr1_uniandes_edu_co/EQrlw2ckuHlBjF0dKAlpTkEBjYnkmbke323JiGwGzRnKkw?e=0qaI1v)
 <img width="2054" height="953" alt="image" src="https://github.com/user-attachments/assets/bfc238d1-bf92-4dc7-87b7-4ec6ed9cfda5" />
 
-
-## Modelo de despliegue
+## Diagrama de despliegue
+[Diagrama](https://uniandes-my.sharepoint.com/:i:/g/personal/af_villamizarr1_uniandes_edu_co/Ef6p59RhL75Bhrba_HIM7IgBgDcO_fWHX7APIqf4odAg1A?e=QqPfmH)
 <img width="1171" height="1016" alt="image" src="https://github.com/user-attachments/assets/4948bc5c-4f5d-4b6f-913c-febf4cf613e9" />
+
+## Diagrama de contexto
+[Diagrama](https://github.com/MISO-projects/ProyectoFinal/blob/main/docs/context_diagram.md)
+<img width="922" height="563" alt="image" src="https://github.com/user-attachments/assets/381a0b36-70be-416f-97c1-f971e73c574e" />
+
+## Diagrama de dominio 
+[Diagrama](https://github.com/MISO-projects/ProyectoFinal/blob/main/docs/domain_diagram.md)
+<img width="995" height="713" alt="image" src="https://github.com/user-attachments/assets/1c439276-c7a9-4c75-8ee0-d0e7c9c62178" />
