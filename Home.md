@@ -28,5 +28,7 @@
 * Visión de arquitectura
    * [Diagrama de Contexto](https://github.com/MISO-projects/ProyectoFinal/blob/main/docs/context_diagram.md)
    * [Diagrama de Dominio](https://github.com/MISO-projects/ProyectoFinal/blob/main/docs/domain_diagram.md)
+   * [Diagrama de Componentes](https://uniandes-my.sharepoint.com/:i:/g/personal/af_villamizarr1_uniandes_edu_co/EQrlw2ckuHlBjF0dKAlpTkEBjYnkmbke323JiGwGzRnKkw?e=0qaI1v)
+   * [Diagrama de Despliegue](https://uniandes-my.sharepoint.com/:i:/g/personal/af_villamizarr1_uniandes_edu_co/Ef6p59RhL75Bhrba_HIM7IgBgDcO_fWHX7APIqf4odAg1A?e=QqPfmH)
 * Tablero del proyecto
 * Video con evidencias
