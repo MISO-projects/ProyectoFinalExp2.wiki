@@ -1,4 +1,3 @@
-## Priorización de escenarios de calidad
 A partir de las historias de usuario consideradas para la construcción del prototipo, se hizo el filtrado de la lista de requisitos de calidad identificados previamente. 
 
 Para la priorización de los escenarios de calidad se tuvieron en cuenta dos criterios:
@@ -33,7 +32,7 @@ Una vez establecida la puntuación de cada escenario, se sumaron los puntajes y 
 | Latencia            | ASR01  | 3                   | 2                    | 5     |
 | Latencia            | ASR09  | 2                   | 3                    | 5     |
 
-## Escenarios detallado
+## Escenarios detallados
 A continuación se muestra cada escenario completo en orden de prioridad
 
 | Atributo de calidad | Código | Fuente                        | Estímulo                                                                                                                                                         | Artefacto                            | Ambiente         | Respuesta                                                               | Medida de la respuesta                                                                                                 |
