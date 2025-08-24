@@ -10,32 +10,32 @@ Los puntos de historia definidos en el proyecto es de **104 Puntos de historia**
 
 | Sprint | Historia | PH |
 | --- | --- | --- |
-| Sprint 01 | Registro proveedores |5|
-| Sprint 01 | Carga productos individual |3|
-| Sprint 01 | Login usuario web |5|
-| Sprint 01 | Registro vendedores |3|
-| Sprint 01 | Consulta de clientes |3|
-| Sprint 01 | Consultar inventario |3|
-| Sprint 01 | Registro de cliente |3|
-| Sprint 01 | Login de usuario mobile |3|
+| Sprint 01 | [Registro proveedores](https://medisupply-miso.atlassian.net/issues/?jql=textfields%20~%20%22Registro%20proveedores%2A%22&selectedIssue=MEDSUP-103&wildcardFlag=true) |5|
+| Sprint 01 | [Carga productos individual](https://medisupply-miso.atlassian.net/browse/MEDSUP-104) |3|
+| Sprint 01 | [Login usuario web](https://medisupply-miso.atlassian.net/issues/?jql=textfields%20~%20%22login%2A%22&selectedIssue=MEDSUP-109&wildcardFlag=true) |5|
+| Sprint 01 | [Registro vendedores](https://medisupply-miso.atlassian.net/browse/MEDSUP-117) |3|
+| Sprint 01 | [Consulta de clientes](https://medisupply-miso.atlassian.net/browse/MEDSUP-126) |3|
+| Sprint 01 | [Consultar inventario](https://medisupply-miso.atlassian.net/browse/MEDSUP-126) |3|
+| Sprint 01 | [Registro de cliente](https://medisupply-miso.atlassian.net/browse/MEDSUP-108) |3|
+| Sprint 01 | [Login de usuario mobile](https://medisupply-miso.atlassian.net/browse/MEDSUP-109) |3|
 | **SPRINT 01**| **SUMATORIA** |**28**|
-| Sprint 02 | Actualización de inventario |3|
-| Sprint 02 | Consulta de productos en bodega |3|
-| Sprint 02 | Generación de rutas de entrega  |8|
-| Sprint 02 | Creación planes de venta |8|
-| Sprint 02 | Registro de visita |3|
-| Sprint 02 | Creación de pedido |5|
-| Sprint 02 | Procesamiento de video (Captura de evidencia) |5|
-| Sprint 02 | Consulta de estado de pedido |3|
+| Sprint 02 | [Actualización de inventario](https://medisupply-miso.atlassian.net/browse/MEDSUP-127) |3|
+| Sprint 02 | [Consulta de productos en bodega](https://medisupply-miso.atlassian.net/browse/MEDSUP-106) |3|
+| Sprint 02 | [Generación de rutas de entrega](https://medisupply-miso.atlassian.net/browse/MEDSUP-115)  |8|
+| Sprint 02 | [Creación planes de venta](https://medisupply-miso.atlassian.net/browse/MEDSUP-116) |8|
+| Sprint 02 | [Registro de visita](https://medisupply-miso.atlassian.net/browse/MEDSUP-123) |3|
+| Sprint 02 | [Creación de pedido](https://medisupply-miso.atlassian.net/browse/MEDSUP-110) |5|
+| Sprint 02 | [Procesamiento de video (Captura de evidencia)](https://medisupply-miso.atlassian.net/browse/MEDSUP-120) |5|
+| Sprint 02 | [Consulta de estado de pedido](https://medisupply-miso.atlassian.net/browse/MEDSUP-111) |3|
 | **SPRINT 02**| **SUMATORIA** |**38**|
-| Sprint 03 | Carga productos (masivo) |5|
-| Sprint 03 | Localización de productos en bodega |3|
-| Sprint 03 | Alerta acción sospechosa |8|
-| Sprint 03 | Auditoria movimientos |5|
-| Sprint 03 | Consulta de reportes de vendedores |3|
-| Sprint 03 | Consulta de ruta de visita |3|
-| Sprint 03 | Generación de recomendación |8|
-| Sprint 03 | Consulta de entregas programadas |3|
+| Sprint 03 | [Carga productos (masivo)](https://medisupply-miso.atlassian.net/browse/MEDSUP-105) |5|
+| Sprint 03 | [Localización de productos en bodega](https://medisupply-miso.atlassian.net/browse/MEDSUP-107) |3|
+| Sprint 03 | [Alerta acción sospechosa](https://medisupply-miso.atlassian.net/browse/MEDSUP-118) |8|
+| Sprint 03 | [Auditoria movimientos](https://medisupply-miso.atlassian.net/browse/MEDSUP-119) |5|
+| Sprint 03 | [Consulta de reportes de vendedores](https://medisupply-miso.atlassian.net/browse/MEDSUP-113) |3|
+| Sprint 03 | [Consulta de ruta de visita](https://medisupply-miso.atlassian.net/browse/MEDSUP-122) |3|
+| Sprint 03 | [Generación de recomendación](https://medisupply-miso.atlassian.net/browse/MEDSUP-121) |8|
+| Sprint 03 | [Consulta de entregas programadas](https://medisupply-miso.atlassian.net/browse/MEDSUP-112) |3|
 | **SPRINT 03**| **SUMATORIA** |**38**|
 | **SPRINT 01-02-03**| **SUMATORIA TOTAL** |**104**|
 
