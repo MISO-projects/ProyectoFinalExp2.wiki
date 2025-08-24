@@ -34,5 +34,10 @@
 * Video con evidencias
 
 ### Semana 03
-* [Priorización de escenarios de calidad]()
-* [Definición de frameworks y ambientes](Definición-de-frameworks-y-ambientes)
+* [Priorización de escenarios de calidad](https://github.com/MISO-projects/ProyectoFinal/wiki/Escenarios-de-calidad-priorizados)
+* [Tablero con historias priorizadas](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1/backlog)
+* [Estrategia de pruebas actualizada](https://docs.google.com/document/d/1txiLBn1pCGib_w3qzMODzfj3gAXhxQF4q7qrDluAQi8/edit?tab=t.0)
+* [Definición de frameworks y ambientes](https://github.com/MISO-projects/ProyectoFinal/wiki/Definici%C3%B3n-de-frameworks-y-ambientes)
+* [Tablero de actividades](https://github.com/orgs/MISO-projects/projects/4)
+
+
