@@ -32,3 +32,7 @@
    * [Diagrama de Despliegue](https://uniandes-my.sharepoint.com/:i:/g/personal/af_villamizarr1_uniandes_edu_co/Ef6p59RhL75Bhrba_HIM7IgBgDcO_fWHX7APIqf4odAg1A?e=QqPfmH)
 * [Tablero del proyecto](https://github.com/orgs/MISO-projects/projects/4)
 * Video con evidencias
+
+### Semana 03
+* [Priorización de escenarios de calidad]()
+* [Definición de frameworks y ambientes](Definición-de-frameworks-y-ambientes)
