@@ -6,6 +6,9 @@ Teniendo en cuenta el cálculo de la velocidad del equipo, la capacidad del equi
 
 
 ## Distribución del equipo
+
+**Aclaración: Esta estimación a alto nivel se realizó con el propósito de hacer una estimación de la velocidad del equipo. La estimación real de cada historia de usuario se realizará una vez se definan los criterios de aceptación**
+
 Los puntos de historia definidos en el proyecto es de **104 Puntos de historia**, se tiene destinado ejecutar 28 historias de usuario en el sprint 01, 38 puntos de historia en el sprint 02, y 38 puntos de historia en el sprint 03 
 
 | Sprint | Historia | PH |
