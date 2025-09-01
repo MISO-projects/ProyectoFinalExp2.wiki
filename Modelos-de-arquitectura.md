@@ -16,6 +16,14 @@
 ![despliegue drawio](https://github.com/user-attachments/assets/4a15cdc1-f977-4481-8790-972a03f2bf7b)
 ![despliegue-ordenes drawio](https://github.com/user-attachments/assets/791bdcbd-5a21-44e0-975b-795902f9c389)
 
+## Decisiones de Arquitectura
+* Usar Kubernetes (GKE) con Autoescalado (HPA) como respuesta directa a la Escalabilidad (ASR15 y ASR37). El Horizontal Pod Autoscaler (HPA) es el mecanismo que permitirá que el subsistema de Órdenes aumente sus réplicas (pods) para manejar el pico de 100 a 400 pedidos por minuto. Sin esta táctica, el sistema colapsaría bajo esa carga.
+
+* Implementar una Caché (Redis), implementado como táctica principal para atacar la Latencia. Es la solución directa para cumplir con ASR02 (consulta de inventario en < 2s) y ASR03 (localización de producto en < 1s). Al colocar una caché frente al servicio de Inventario, las consultas frecuentes se resuelven en milisegundos evitando el costo de ir a la base de datos principal.
+
+* Separar las Bases de Datos para CQRS en Órdenes (Réplicas de Lectura), esta decisión de despliegue soporta el patrón CQRS y ataca tanto la Escalabilidad como la Latencia de los ASR ASR15 y ASR37. Al tener una base de datos de lectura separada, el alto volumen de consultas de estado de pedidos no interfiere ni ralentiza el alto volumen de creación de nuevos pedidos, permitiendo que ambas operaciones escalen de forma independiente.
+
+* Usar Servicios Gestionados (Cloud SQL, Pub/Sub), esta es una decisión fundamental que soporta la Disponibilidad (≥99.95%) requerida por el proyecto.
 
 # Vista de información
 ![información drawio](https://github.com/user-attachments/assets/e5946d5b-94e7-431c-b012-5a775bc2f010)
