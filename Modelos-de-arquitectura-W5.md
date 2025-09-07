@@ -1,3 +1,5 @@
+**Nota:** [Enlace a Draw.io](https://drive.google.com/file/d/1N0isQioIxRi-Meci0b-pbMaKNSLyXgIW/view?usp=sharing) para ver diagramas en mayor detalle
+
 # Vista Funcional
 ![ProyectoI-DiagramasDetallados-Componentes drawio](https://github.com/user-attachments/assets/87e49be3-b14c-4e76-99fc-57f0605df0a9)
 
