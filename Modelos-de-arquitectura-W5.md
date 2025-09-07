@@ -1,8 +1,13 @@
 # Vista Funcional
 ![ProyectoI-DiagramasDetallados-Componentes drawio](https://github.com/user-attachments/assets/87e49be3-b14c-4e76-99fc-57f0605df0a9)
+
+### Sub-sistemas
 ![ProyectoI-DiagramasDetallados-Subsystem Ordenes drawio](https://github.com/user-attachments/assets/f1220bae-6943-4ebd-adea-f8f9b9e76e19)
 ![ProyectoI-DiagramasDetallados-Subsystem Inventario drawio](https://github.com/user-attachments/assets/7d5968e0-2c82-43e5-b1fe-1392831a7333)
 ![ProyectoI-DiagramasDetallados-Subsystem Logística drawio](https://github.com/user-attachments/assets/7fabaa42-e7a7-4ed7-b6e6-ea115fd19e59)
+
+### Módulos Front
+![ProyectoI-DiagramasDetallados-Módulos Front drawio](https://github.com/user-attachments/assets/1d05b9fa-5bd7-4901-b3bb-6265846da3a2)
 
 | Tácticas y patrones aplicados                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | ASRs Relacionados   |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------- |
