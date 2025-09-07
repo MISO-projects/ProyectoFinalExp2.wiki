@@ -48,7 +48,7 @@
 * [Tablero de actividades](https://github.com/orgs/MISO-projects/projects/4)
 
 ### Semana 05
-* [Modelos de arquitectura](https://github.com/MISO-projects/ProyectoFinal/wiki/Modelos-de-arquitectura)
+* [Modelos de arquitectura](https://github.com/MISO-projects/ProyectoFinal/wiki/Modelos-de-arquitectura-W5)
 * [Diseño de Experimentos de arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_penat1_uniandes_edu_co/EfwpZ6tS8q1Gsr9X5imZwEoB_pljXi9m2D31_rPlE_-fDA?e=1n5gqF)
 * [Estrategia de pruebas actualizada](https://docs.google.com/document/d/1txiLBn1pCGib_w3qzMODzfj3gAXhxQF4q7qrDluAQi8/edit?tab=t.0)
 * [Tablero de actividades](https://github.com/orgs/MISO-projects/projects/4)
