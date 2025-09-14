@@ -1,10 +1,12 @@
 **Nota:** [Enlace a Draw.io](https://drive.google.com/file/d/1N0isQioIxRi-Meci0b-pbMaKNSLyXgIW/view?usp=sharing) para ver diagramas en mayor detalle
 
 # Vista Funcional
-![ProyectoI-DiagramasDetallados-Componentes drawio](https://github.com/user-attachments/assets/87e49be3-b14c-4e76-99fc-57f0605df0a9)
+![ProyectoI-DiagramasDetallados-Componentes drawio](https://github.com/user-attachments/assets/e4304dd2-43b1-4e99-bb75-361d116e0b74)
 
 ### Sub-sistemas
-![ProyectoI-DiagramasDetallados-Subsystem Ordenes drawio](https://github.com/user-attachments/assets/5ab566d8-bb6c-4e6e-b53c-0be9741ef9b9)
+![ProyectoI-DiagramasDetallados-Subsystem Ordenes drawio](https://github.com/user-attachments/assets/78e56d3b-90d1-4bcd-bf0a-bbaf04b6fa42)
+
+
 
 ![ProyectoI-DiagramasDetallados-Subsystem Inventario drawio](https://github.com/user-attachments/assets/7d5968e0-2c82-43e5-b1fe-1392831a7333)
 ![ProyectoI-DiagramasDetallados-Subsystem Logística drawio](https://github.com/user-attachments/assets/7fabaa42-e7a7-4ed7-b6e6-ea115fd19e59)
