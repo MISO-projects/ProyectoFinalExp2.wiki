@@ -61,3 +61,4 @@
 * Versión inicial del plan de trabajo para "Proyecto Final 2":
   - [Plan de trabajo para Sprints 1, 2 y 3](https://github.com/MISO-projects/ProyectoFinalExp2/wiki/Capacidad-del-Equipo-%E2%80%90-Velocidad#distribución-del-equipo)
   - [Detalle de historias de usuario refinadas para Sprint 1](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1/backlog)
+* [Tablero de actividades](https://github.com/orgs/MISO-projects/projects/4)
