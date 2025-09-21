@@ -52,3 +52,12 @@
 * [Diseño de Experimentos de arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/ja_penat1_uniandes_edu_co/EfwpZ6tS8q1Gsr9X5imZwEoB_pljXi9m2D31_rPlE_-fDA?e=1n5gqF)
 * [Estrategia de pruebas actualizada](https://docs.google.com/document/d/1txiLBn1pCGib_w3qzMODzfj3gAXhxQF4q7qrDluAQi8/edit?tab=t.0)
 * [Tablero de actividades](https://github.com/orgs/MISO-projects/projects/4)
+
+### Semana 07
+* [Prototipo web](https://www.figma.com/design/rWvohr5xAuh6xZFN09i7va/MediSupply?node-id=0-1&t=nIzkz18b3r1nonEt-1)
+* [Prototipo mobile](https://www.figma.com/design/rWvohr5xAuh6xZFN09i7va/MediSupply?node-id=1-2&t=nIzkz18b3r1nonEt-1)
+* [Resultados finales de experimentación](url)
+* [Modelos de arquitectura](https://github.com/MISO-projects/ProyectoFinal/wiki/Modelos-de-arquitectura-W5)
+* Versión inicial del plan de trabajo para "Proyecto Final 2":
+  - [Plan de trabajo para Sprints 1, 2 y 3](https://github.com/MISO-projects/ProyectoFinalExp2/wiki/Capacidad-del-Equipo-%E2%80%90-Velocidad#distribución-del-equipo)
+  - [Detalle de historias de usuario refinadas para Sprint 1](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1/backlog)
