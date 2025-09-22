@@ -1,23 +1,80 @@
 # Experimento 1
 
-## Titulo del experimento 
-Propósito del experimento  
+## Validación de CQRS para la escalabílidad del servicio de órdenes​
+Validar la hipótesis de que el patrón CQRS con arquitectura de microservicios permite satisfacer los requerimientos de escalabilidad para el servicio de órdenes, soportando un aumento temporal de la capacidad de procesamiento de 100 a 400 órdenes por minuto durante 1 hora
 ## Resultados  Obtenidos 
-Resumen de los resultados obtenidos, es decir, si la hipótesis de diseño se cumplió o no
+
+Con las pruebas de carga realizadas con K6 se obtuvieron los siguientes resultados:
+### Creación de órdenes
+![k6-create-orders](https://github.com/user-attachments/assets/dfd733ac-b685-43c3-a910-9272c7ca228a)
+
+### Consulta de órdenes
+
+![k6-query-orders](https://github.com/user-attachments/assets/6a7bdf0a-e1ca-4ac7-89dc-9f04543050ac)
+
+
+
 ## Esfuerzo total invertido 
-Tiempo y horas hombre reales utilizadas para implementar el experimento
+El esfuerzo total invertido fue de 18–22 horas hombre. Las actividades incluyeron:
+- Construcción de microservicios independientes para pruebas locales
+- Construcción de scripts de despliegue en cloud run
+- Configuración de servicio de redis en cluster de k8s
+- Elaboración de scripts de prueba de carga en K6
+- Análisis de resultados
 
 ## Hipótesis de diseño  asociada al experimento
 
 ### Punto de sensibilidad 
+Microservicios CQRS: Comando de creación de órdenes y Consulta de órdenes​
+Broker de eventos: para distribución de comandos a múltiples workers y sincronización de modelo de lectura​
+Caché: para mantener tiempos de respuesta bajos en las consultas
 ### Historia de arquitectura asociada 
+
+#### ASR-15​
+Atributo de calidad: Escalabilidad​  
+Fuente: Cliente institucional​  
+Estímulo: Solicitud de creación de pedidos​  
+Artefacto: Componente de órdenes​  
+Ambiente: Operación normal​  
+Respuesta: Creación efectiva de pedidos​  
+Medida de la respuesta: Aumento temporal de la capacidad de procesamiento de pedidos de 100 pedidos/minuto a 400 pedidos/minuto durante 1 hora
+
+#### ASR-37​
+
+Atributo de calidad: Escalabilidad​  
+Fuente: Cliente institucional​  
+Estímulo: Solicitud de consulta de estado de pedido​  
+Artefacto: Componente de órdenes​  
+Ambiente: Operación normal​  
+Respuesta: Información de estado del pedido​  
+Medida de la respuesta: Aumento temporal de la capacidad de procesamiento de pedidos de 100 pedidos/minuto a 400 pedidos/minuto durante 1 hora
+
 ### Nivel de incertidumbre 
+Que los microservicios para creación de órdenes y consulta de órdenes puedan escalar de forma independiente y mantener los tiempos de respuesta establecidos, la sincronización entre el modelo de escritura y el modelo de lectura tendrían una consistencia eventual que se espera pueda ser obtenida en corto tiempo. Para el servicio de consulta se introduce una caché para garantizar bajos tiempos de respuesta pero requiere una estrategia de invalidación adecuada
 
 ## Análisis de los resultados obtenidos
 
-1- Indique si la hipótesis de diseño pudo ser confirmada o no
-2- En caso de que la hipótesis se haya confirmado, explique las decisiones de arquitectura que favorecieron el resultado
-3- En caso de que los resultados del experimento no hayan sido favorables, explique por qué y cuáles cambios realizaría en el diseño
+A continuación se indican los resultados esperados para este experimento:
+- Capacidad sostenida de procesamiento de 400 órdenes por minuto durante 1 hora​
+- Tiempo de respuesta para consultas de órdenes menor a 1 segundo​
+- Tiempo de respuesta para creación de órdenes menor a 2 segundos​
+- Escalamiento independiente de los componentes de comandos y consulta
+
+### ¿Se confirmó la hipótesis de diseño?
+Si, ya que con los resultados obtenidos en las pruebas de carga, fue posible observar:
+- Tiempos de respuesta menores a dos segundos para la creación de órdenes, estando en promedio alrededor de 137.72ms
+- Tiempos de respuesta menores a un segundo para la consulta de órdenes, estando en promedio alrededor de 152.06ms
+- Cada servicio es capaz de escalar de forma independiente para ajustarse a los incrementos en la demanda
+
+### Decisiones de arquitectura que favorecieron el resultado
+- Utilización del patrón CQRS para separar en distintos servicios las responsabilidades de creación y consulta segregando aún más cada componente
+- Construir servicios en un sistema administrado que se encargue del autoescalamiento para responder a los picos de demanda
+- Tener un servicio encargado únicamente de recibir solicitudes de creación y despacharlas a un tópico de comandos
+- Tener un servicio encargado de recibir los comandos de creación y almacenarlos en base de datos, para luego de esto emitir eventos para generar las proyecciones
+- Tener un servicio dedicado para generar las vistas materializadas (proyecciones) de las órdenes creadas, donde se almacenan registros denormalizados para evitar joins que puedan introducir latencia
+- Tener un servicio dedicado para las consultas a la vista materializada
+- Utilización de un servicio de caché para reducir aún más la latencia 
+
 
 
 # Experimento 2
