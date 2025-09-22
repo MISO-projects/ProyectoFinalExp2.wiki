@@ -56,7 +56,7 @@
 ### Semana 07
 * [Prototipo web](https://www.figma.com/design/rWvohr5xAuh6xZFN09i7va/MediSupply?node-id=0-1&t=nIzkz18b3r1nonEt-1)
 * [Prototipo mobile](https://www.figma.com/design/rWvohr5xAuh6xZFN09i7va/MediSupply?node-id=1-2&t=nIzkz18b3r1nonEt-1)
-* [Resultados finales de experimentación](url)
+* [Resultados finales de experimentación](https://github.com/MISO-projects/ProyectoFinalExp2/wiki/Experimentos)
 * [Modelos de arquitectura](https://github.com/MISO-projects/ProyectoFinal/wiki/Modelos-de-arquitectura-W5)
 * Versión inicial del plan de trabajo para "Proyecto Final 2":
   - [Plan de trabajo para Sprints 1, 2 y 3](https://github.com/MISO-projects/ProyectoFinalExp2/wiki/Capacidad-del-Equipo-%E2%80%90-Velocidad#distribución-del-equipo)
