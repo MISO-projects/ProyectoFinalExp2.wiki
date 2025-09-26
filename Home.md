@@ -62,3 +62,13 @@
   - [Plan de trabajo para Sprints 1, 2 y 3](https://github.com/MISO-projects/ProyectoFinalExp2/wiki/Capacidad-del-Equipo-%E2%80%90-Velocidad#distribución-del-equipo)
   - [Detalle de historias de usuario refinadas para Sprint 1](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1/backlog)
 * [Tablero de actividades](https://github.com/orgs/MISO-projects/projects/4)
+
+
+### Semana 08
+
+* [Modelos de arquitectura](https://github.com/MISO-projects/ProyectoFinal/wiki/Modelos-de-arquitectura-W5)
+* [Prototipo web](https://www.figma.com/design/rWvohr5xAuh6xZFN09i7va/MediSupply?node-id=0-1&t=nIzkz18b3r1nonEt-1)
+* [Prototipo mobile](https://www.figma.com/design/rWvohr5xAuh6xZFN09i7va/MediSupply?node-id=1-2&t=nIzkz18b3r1nonEt-1)
+* [Detalle de historias de usuario refinadas para Sprint 1](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1/backlog)
+* [Documento de lecciones aprendidas]()
+* [Tablero de actividades](https://github.com/orgs/MISO-projects/projects/4)
