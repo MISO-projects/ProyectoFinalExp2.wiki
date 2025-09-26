@@ -1,5 +1,3 @@
-# Lecciones Aprendidas 
-
 Durante el desarrollo de Proyecto Final 1 identificamos aprendizajes importantes que pueden ser valiosos para futuros equipos: 
 
 ## Preparación y Fundamentos 
