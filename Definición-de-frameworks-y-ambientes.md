@@ -10,7 +10,7 @@
 ## Framework para el componente web
 
 - **Angular** → framework frontend de Google, basado en TypeScript, ideal para apps SPA escalables y modulares.
-- **Flask** → microframework en Python, minimalista y flexible, ideal para construir APIs REST y servicios backend ligeros.
+- **Flask/fast-api** → microframework en Python, minimalista y flexible, ideal para construir APIs REST y servicios backend ligeros.
 ## Framework para el componente mobile
 
 - **Android Jetpack** → conjunto de librerías modernas para desarrollo Android: ciclo de vida, navegación, persistencia y UI declarativa.
