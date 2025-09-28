@@ -1,4 +1,5 @@
 Durante el desarrollo de Proyecto Final 1 identificamos aprendizajes importantes que pueden ser valiosos para futuros equipos: 
+> [Enlace](https://drive.google.com/file/d/1emH79TtYFcp-eKNwjTrmXaNf9dNO03H3/view?usp=sharing) a video (solicitado para canal público de MISO)
 
 ## Preparación y Fundamentos 
 
