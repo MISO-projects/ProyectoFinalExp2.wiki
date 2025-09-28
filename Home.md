@@ -68,8 +68,10 @@
 
 * [Modelos de arquitectura](https://github.com/MISO-projects/ProyectoFinal/wiki/Modelos-de-arquitectura-W5)
 * [Resultados finales de experimentación](https://github.com/MISO-projects/ProyectoFinalExp2/wiki/Experimentos)
-* [Prototipo web](https://www.figma.com/design/rWvohr5xAuh6xZFN09i7va/MediSupply?node-id=0-1&t=nIzkz18b3r1nonEt-1)
-* [Prototipo mobile](https://www.figma.com/design/rWvohr5xAuh6xZFN09i7va/MediSupply?node-id=1-2&t=nIzkz18b3r1nonEt-1)
+* Prototipos
+  * [Prototipo web](https://www.figma.com/design/rWvohr5xAuh6xZFN09i7va/MediSupply?node-id=0-1&t=nIzkz18b3r1nonEt-1)
+  * [Prototipo mobile](https://www.figma.com/design/rWvohr5xAuh6xZFN09i7va/MediSupply?node-id=1-2&t=nIzkz18b3r1nonEt-1)
+  * [Documentación técnica](https://github.com/MISO-projects/ProyectoFinalExp2/wiki/Documentación-técnica)
 * [Detalle de historias de usuario refinadas para Sprint 1](https://medisupply-miso.atlassian.net/jira/software/projects/MEDSUP/boards/1/backlog)
 * [Documento de lecciones aprendidas](https://github.com/MISO-projects/ProyectoFinalExp2/wiki/Lecciones-Aprendidas)
 * [Tablero de actividades](https://github.com/orgs/MISO-projects/projects/4)
